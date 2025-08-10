@@ -21,8 +21,25 @@ public class ApiTest {
 //    userService.queryUserInfo();
 //  }
 
+//  @Test
+//  public void test_BeanFactory_2() {
+//    // 初始化 beanFactory
+//    DefaultListableBeanFactory beanFactory = new DefaultListableBeanFactory();
+//    // 注册 bean
+//    // 把 bean的创建交给容器，不是手动new
+//    BeanDefinition beanDefinition = new BeanDefinition(UserService.class);
+//    beanFactory.registerBeanDefinition("userService", beanDefinition);
+//    // 第一次获取 bean
+//    UserService userService = (UserService) beanFactory.getBean("userService");
+//    userService.queryUserInfo();
+//
+//    // 第二次获取 bean
+//    UserService userService_singleton = (UserService) beanFactory.getBean("userService");
+//    userService_singleton.queryUserInfo();
+//  }
+
   @Test
-  public void test_BeanFactory_2() {
+  public void test_BeanFactory_3() {
     // 初始化 beanFactory
     DefaultListableBeanFactory beanFactory = new DefaultListableBeanFactory();
     // 注册 bean
@@ -34,7 +51,7 @@ public class ApiTest {
     userService.queryUserInfo();
 
     // 第二次获取 bean
-    UserService userService_singleton = (UserService) beanFactory.getBean("userService");
+    UserService userService_singleton = (UserService) beanFactory.getBean("userService","3A87");
     userService_singleton.queryUserInfo();
   }
 }
